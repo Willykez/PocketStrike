@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketStrike</string>
+    <string name="cd_open_drawer">Open sidebar</string>
+    <string name="cd_new_chat">New chat</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_stop">Stop generation</string>
+    <string name="cd_attach">Attach files</string>
+    <string name="cd_voice">Voice input</string>
+    <string name="cd_logo">PocketStrike logo</string>
+</resources>
